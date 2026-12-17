@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!--
+      Content Security Policy. Static hosts can't send headers, so it lives here.
+      Never add 'unsafe-inline' (scripts), 'unsafe-eval', or third-party origins.
+      Dev-only relaxations are applied by vite.config.ts and never reach a build.
+      (frame-ancestors can't be set from a meta tag; set it as a header if the host allows.)
+      No upgrade-insecure-requests: every source is 'self', which already uses the page's
+      own scheme, so it adds nothing. WebKit also applies it to http://127.0.0.1, which
+      breaks local e2e testing.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- Icons: generated from src/lib/brand/logo.ts by `./dx-e2e pnpm icons:generate`. -->
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#f3f3f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0b0d" media="(prefers-color-scheme: dark)" />
+    <meta
+      name="description"
+      content="The meta information around video games: play order, essentials, fixes and near-essential mods."
+    />
+    <title>GameDex</title>
+    <script src="/theme-init.js"></script>
+    <script type="module" crossorigin src="/assets/main-DDFAMuBE.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/dataset-D68H6ZrY.js">
+    <link rel="stylesheet" crossorigin href="/assets/style-3w4gCwpK.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>

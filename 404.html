@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- The same CSP as index.html. Never weaken it. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- Icons: generated from src/lib/brand/logo.ts by `./dx-e2e pnpm icons:generate`. -->
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#f3f3f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0b0d" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="noindex" />
+    <title>Not found · GameDex</title>
+    <script src="/theme-init.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/style-3w4gCwpK.css">
+  </head>
+  <body>
+    <!--
+      Static hosts serve this for any unknown path. GameDex is one page, so
+      every list and game lives in the query string of the home page; this
+      page only points back there. / is the configured base path.
+    -->
+    <main class="not-found">
+      <p class="label muted">Error 404</p>
+      <h1>Page not found</h1>
+      <p>GameDex is a single page. Every list and game has a link on it.</p>
+      <p><a class="label home" href="/">Go to GameDex</a></p>
+    </main>
+  </body>
+</html>
